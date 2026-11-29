@@ -1,33 +1,8 @@
 {
   "menu": "INFANZIA",
   "source": "https://www.menuchiaro.it/cinisellobalsamo/it#/MenuDettaglio/MTA2ODA2X01JQ0lJTg==/Utenza/SU5G",
-  "updated_at": "2026-11-28T05:40:20.054Z",
+  "updated_at": "2026-11-29T05:40:20.400Z",
   "days": {
-    "2026-10-29": {
-      "closed": false,
-      "items": [
-        {
-          "category": "Primo piatto",
-          "dish": "PASTA INTEGRALE ALLA MIMOSA"
-        },
-        {
-          "category": "Secondo piatto",
-          "dish": "BOCCONCINI DI TACCHINO AGLI AROMI"
-        },
-        {
-          "category": "Contorno",
-          "dish": "PISELLI* ALL'OLIO"
-        },
-        {
-          "category": "Pane",
-          "dish": "PANE"
-        },
-        {
-          "category": "Frutta Dessert",
-          "dish": "FRUTTA ESTIVA"
-        }
-      ]
-    },
     "2026-10-30": {
       "closed": false,
       "items": [
@@ -757,6 +732,31 @@
         {
           "category": "Pane",
           "dish": "PANE"
+        },
+        {
+          "category": "Frutta Dessert",
+          "dish": "FRUTTA DI STAGIONE"
+        }
+      ]
+    },
+    "2026-12-09": {
+      "closed": false,
+      "items": [
+        {
+          "category": "Primo piatto",
+          "dish": "CREMA DI VERDURE CON ORZO"
+        },
+        {
+          "category": "Secondo piatto",
+          "dish": "COTOLETTA DI POLLO"
+        },
+        {
+          "category": "Contorno",
+          "dish": "PATATE AL FORNO"
+        },
+        {
+          "category": "Pane",
+          "dish": "PANE DI GRANO DURO"
         },
         {
           "category": "Frutta Dessert",
