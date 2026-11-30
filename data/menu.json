@@ -1,33 +1,8 @@
 {
   "menu": "INFANZIA",
   "source": "https://www.menuchiaro.it/cinisellobalsamo/it#/MenuDettaglio/MTA2ODA2X01JQ0lJTg==/Utenza/SU5G",
-  "updated_at": "2026-11-29T05:40:20.400Z",
+  "updated_at": "2026-11-30T05:40:36.980Z",
   "days": {
-    "2026-10-30": {
-      "closed": false,
-      "items": [
-        {
-          "category": "Primo piatto",
-          "dish": "PIZZA"
-        },
-        {
-          "category": "Secondo piatto",
-          "dish": "ACQUA"
-        },
-        {
-          "category": "Contorno",
-          "dish": "POMODORI CON ORIGANO"
-        },
-        {
-          "category": "Pane",
-          "dish": "GRISSINI"
-        },
-        {
-          "category": "Frutta Dessert",
-          "dish": "GELATO PANNA E CIOCCOLATO"
-        }
-      ]
-    },
     "2026-10-31": {
       "closed": true,
       "items": []
@@ -757,6 +732,31 @@
         {
           "category": "Pane",
           "dish": "PANE DI GRANO DURO"
+        },
+        {
+          "category": "Frutta Dessert",
+          "dish": "FRUTTA DI STAGIONE"
+        }
+      ]
+    },
+    "2026-12-10": {
+      "closed": false,
+      "items": [
+        {
+          "category": "Primo piatto",
+          "dish": "PASTA ALLA CREMA DI FORMAGGI"
+        },
+        {
+          "category": "Secondo piatto",
+          "dish": "TORTINO RICOTTA E ZUCCHINE"
+        },
+        {
+          "category": "Contorno",
+          "dish": "INSALATA VERDE"
+        },
+        {
+          "category": "Pane",
+          "dish": "PANE"
         },
         {
           "category": "Frutta Dessert",
