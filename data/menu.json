@@ -1,12 +1,8 @@
 {
   "menu": "INFANZIA",
   "source": "https://www.menuchiaro.it/cinisellobalsamo/it#/MenuDettaglio/MTA2ODA2X01JQ0lJTg==/Utenza/SU5G",
-  "updated_at": "2026-11-30T05:40:36.980Z",
+  "updated_at": "2026-12-01T05:40:33.437Z",
   "days": {
-    "2026-10-31": {
-      "closed": true,
-      "items": []
-    },
     "2026-11-01": {
       "closed": true,
       "items": []
@@ -753,6 +749,31 @@
         {
           "category": "Contorno",
           "dish": "INSALATA VERDE"
+        },
+        {
+          "category": "Pane",
+          "dish": "PANE"
+        },
+        {
+          "category": "Frutta Dessert",
+          "dish": "FRUTTA DI STAGIONE"
+        }
+      ]
+    },
+    "2026-12-11": {
+      "closed": false,
+      "items": [
+        {
+          "category": "Primo piatto",
+          "dish": "PASTA INTEGRALE AL POMODORO"
+        },
+        {
+          "category": "Secondo piatto",
+          "dish": "TOTANI* GRATINATI"
+        },
+        {
+          "category": "Contorno",
+          "dish": "FAGIOLINI* ALL'OLIO"
         },
         {
           "category": "Pane",
