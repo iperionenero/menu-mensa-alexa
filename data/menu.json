@@ -1,33 +1,8 @@
 {
   "menu": "INFANZIA",
   "source": "https://www.menuchiaro.it/cinisellobalsamo/it#/MenuDettaglio/MTA2ODA2X01JQ0lJTg==/Utenza/SU5G",
-  "updated_at": "2026-12-03T05:40:27.613Z",
+  "updated_at": "2026-12-04T05:40:26.365Z",
   "days": {
-    "2026-11-03": {
-      "closed": false,
-      "items": [
-        {
-          "category": "Primo piatto",
-          "dish": "RISO CON CREMA DI ZAFFERANO"
-        },
-        {
-          "category": "Secondo piatto",
-          "dish": "FIL. PLATESSA* GRATINATA"
-        },
-        {
-          "category": "Contorno",
-          "dish": "FAGIOLINI* ALL'OLIO"
-        },
-        {
-          "category": "Pane",
-          "dish": "PANE"
-        },
-        {
-          "category": "Frutta Dessert",
-          "dish": "FRUTTA DI STAGIONE"
-        }
-      ]
-    },
     "2026-11-04": {
       "closed": false,
       "items": [
@@ -767,6 +742,31 @@
     "2026-12-13": {
       "closed": true,
       "items": []
+    },
+    "2026-12-14": {
+      "closed": false,
+      "items": [
+        {
+          "category": "Primo piatto",
+          "dish": "RISO AL POMODORO"
+        },
+        {
+          "category": "Secondo piatto",
+          "dish": "FRITTATA CON PATATE"
+        },
+        {
+          "category": "Contorno",
+          "dish": "CAROTE COTTE"
+        },
+        {
+          "category": "Pane",
+          "dish": "PANE INTEGRALE"
+        },
+        {
+          "category": "Frutta Dessert",
+          "dish": "FRUTTA DI STAGIONE"
+        }
+      ]
     }
   }
 }
