@@ -1,12 +1,8 @@
 {
   "menu": "INFANZIA",
   "source": "https://www.menuchiaro.it/cinisellobalsamo/it#/MenuDettaglio/MTA2ODA2X01JQ0lJTg==/Utenza/SU5G",
-  "updated_at": "2026-12-08T05:40:36.551Z",
+  "updated_at": "2026-12-09T05:40:33.654Z",
   "days": {
-    "2026-11-08": {
-      "closed": true,
-      "items": []
-    },
     "2026-11-09": {
       "closed": false,
       "items": [
@@ -784,6 +780,10 @@
           "dish": "FRUTTA DI STAGIONE"
         }
       ]
+    },
+    "2026-12-19": {
+      "closed": true,
+      "items": []
     }
   }
 }
