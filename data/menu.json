@@ -1,12 +1,8 @@
 {
   "menu": "INFANZIA",
   "source": "https://www.menuchiaro.it/cinisellobalsamo/it#/MenuDettaglio/MTA2ODA2X01JQ0lJTg==/Utenza/SU5G",
-  "updated_at": "2026-12-14T05:40:36.172Z",
+  "updated_at": "2026-12-15T05:40:32.827Z",
   "days": {
-    "2026-11-14": {
-      "closed": true,
-      "items": []
-    },
     "2026-11-15": {
       "closed": true,
       "items": []
@@ -753,6 +749,31 @@
         {
           "category": "Contorno",
           "dish": "PATATE ALL'OLIO"
+        },
+        {
+          "category": "Pane",
+          "dish": "PANE"
+        },
+        {
+          "category": "Frutta Dessert",
+          "dish": "FRUTTA DI STAGIONE"
+        }
+      ]
+    },
+    "2026-12-25": {
+      "closed": false,
+      "items": [
+        {
+          "category": "Primo piatto",
+          "dish": "PASTA INTEGRALE AL PESTO"
+        },
+        {
+          "category": "Secondo piatto",
+          "dish": "HAMBURGER CECI E VERDURE*"
+        },
+        {
+          "category": "Contorno",
+          "dish": "INSALATA MISTA"
         },
         {
           "category": "Pane",
