@@ -1,33 +1,8 @@
 {
   "menu": "INFANZIA",
   "source": "https://www.menuchiaro.it/cinisellobalsamo/it#/MenuDettaglio/MTA2ODA2X01JQ0lJTg==/Utenza/SU5G",
-  "updated_at": "2026-12-16T05:40:28.333Z",
+  "updated_at": "2026-12-17T05:40:25.246Z",
   "days": {
-    "2026-11-16": {
-      "closed": false,
-      "items": [
-        {
-          "category": "Primo piatto",
-          "dish": "RISO AL POMODORO"
-        },
-        {
-          "category": "Secondo piatto",
-          "dish": "FRITTATA CON PATATE"
-        },
-        {
-          "category": "Contorno",
-          "dish": "CAROTE COTTE"
-        },
-        {
-          "category": "Pane",
-          "dish": "PANE INTEGRALE"
-        },
-        {
-          "category": "Frutta Dessert",
-          "dish": "FRUTTA DI STAGIONE"
-        }
-      ]
-    },
     "2026-11-17": {
       "closed": false,
       "items": [
@@ -782,6 +757,10 @@
       ]
     },
     "2026-12-26": {
+      "closed": true,
+      "items": []
+    },
+    "2026-12-27": {
       "closed": true,
       "items": []
     }
