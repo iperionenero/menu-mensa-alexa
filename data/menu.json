@@ -1,29 +1,8 @@
 {
   "menu": "INFANZIA",
   "source": "https://www.menuchiaro.it/cinisellobalsamo/it#/MenuDettaglio/MTA2ODA2X01JQ0lJTg==/Utenza/SU5G",
-  "updated_at": "2026-12-18T05:40:26.830Z",
+  "updated_at": "2026-12-19T05:40:19.060Z",
   "days": {
-    "2026-11-18": {
-      "closed": false,
-      "items": [
-        {
-          "category": "Primo piatto",
-          "dish": "LASAGNE ALLA BOLOGNESE"
-        },
-        {
-          "category": "Contorno",
-          "dish": "INSALATA CAROTE E MAIS"
-        },
-        {
-          "category": "Pane",
-          "dish": "PANE DI GRANO DURO"
-        },
-        {
-          "category": "Frutta Dessert",
-          "dish": "DESSERT AL CACAO"
-        }
-      ]
-    },
     "2026-11-19": {
       "closed": false,
       "items": [
@@ -757,6 +736,31 @@
         {
           "category": "Frutta Dessert",
           "dish": "YOGURT B.CO DA BERE"
+        }
+      ]
+    },
+    "2026-12-29": {
+      "closed": false,
+      "items": [
+        {
+          "category": "Primo piatto",
+          "dish": "RISO CON CREMA DI ZAFFERANO"
+        },
+        {
+          "category": "Secondo piatto",
+          "dish": "FIL. PLATESSA* GRATINATA"
+        },
+        {
+          "category": "Contorno",
+          "dish": "FAGIOLINI* ALL'OLIO"
+        },
+        {
+          "category": "Pane",
+          "dish": "PANE"
+        },
+        {
+          "category": "Frutta Dessert",
+          "dish": "FRUTTA DI STAGIONE"
         }
       ]
     }
