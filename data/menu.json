@@ -1,33 +1,8 @@
 {
   "menu": "INFANZIA",
   "source": "https://www.menuchiaro.it/cinisellobalsamo/it#/MenuDettaglio/MTA2ODA2X01JQ0lJTg==/Utenza/SU5G",
-  "updated_at": "2026-12-19T05:40:19.060Z",
+  "updated_at": "2026-12-20T05:40:38.691Z",
   "days": {
-    "2026-11-19": {
-      "closed": false,
-      "items": [
-        {
-          "category": "Primo piatto",
-          "dish": "PASTINA IN BRODO VEGETALE"
-        },
-        {
-          "category": "Secondo piatto",
-          "dish": "ARROSTO DI TACCHINO"
-        },
-        {
-          "category": "Contorno",
-          "dish": "PURE' DI PATATE"
-        },
-        {
-          "category": "Pane",
-          "dish": "PANE"
-        },
-        {
-          "category": "Frutta Dessert",
-          "dish": "FRUTTA DI STAGIONE"
-        }
-      ]
-    },
     "2026-11-20": {
       "closed": false,
       "items": [
@@ -757,6 +732,31 @@
         {
           "category": "Pane",
           "dish": "PANE"
+        },
+        {
+          "category": "Frutta Dessert",
+          "dish": "FRUTTA DI STAGIONE"
+        }
+      ]
+    },
+    "2026-12-30": {
+      "closed": false,
+      "items": [
+        {
+          "category": "Primo piatto",
+          "dish": "PASTA POMODORO E PESTO"
+        },
+        {
+          "category": "Secondo piatto",
+          "dish": "FRITTATA AL FORMAGGIO"
+        },
+        {
+          "category": "Contorno",
+          "dish": "INSALATA VERDE"
+        },
+        {
+          "category": "Pane",
+          "dish": "PANE DI GRANO DURO"
         },
         {
           "category": "Frutta Dessert",
