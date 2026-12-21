@@ -1,33 +1,8 @@
 {
   "menu": "INFANZIA",
   "source": "https://www.menuchiaro.it/cinisellobalsamo/it#/MenuDettaglio/MTA2ODA2X01JQ0lJTg==/Utenza/SU5G",
-  "updated_at": "2026-12-20T05:40:38.691Z",
+  "updated_at": "2026-12-21T05:40:35.546Z",
   "days": {
-    "2026-11-20": {
-      "closed": false,
-      "items": [
-        {
-          "category": "Primo piatto",
-          "dish": "CREMA DI FAGIOLI CON CROSTINI INTEGRALI"
-        },
-        {
-          "category": "Secondo piatto",
-          "dish": "FIL. LIMANDA* GRATINATA"
-        },
-        {
-          "category": "Contorno",
-          "dish": "FINOCCHI JULIENNE"
-        },
-        {
-          "category": "Pane",
-          "dish": "PANE"
-        },
-        {
-          "category": "Frutta Dessert",
-          "dish": "FRUTTA DI STAGIONE"
-        }
-      ]
-    },
     "2026-11-21": {
       "closed": true,
       "items": []
@@ -757,6 +732,31 @@
         {
           "category": "Pane",
           "dish": "PANE DI GRANO DURO"
+        },
+        {
+          "category": "Frutta Dessert",
+          "dish": "FRUTTA DI STAGIONE"
+        }
+      ]
+    },
+    "2026-12-31": {
+      "closed": false,
+      "items": [
+        {
+          "category": "Primo piatto",
+          "dish": "PASTINA IN BRODO VEGETALE"
+        },
+        {
+          "category": "Secondo piatto",
+          "dish": "COSCE DI POLLO AL FORNO"
+        },
+        {
+          "category": "Contorno",
+          "dish": "PURE' DI PATATE"
+        },
+        {
+          "category": "Pane",
+          "dish": "PANE"
         },
         {
           "category": "Frutta Dessert",
