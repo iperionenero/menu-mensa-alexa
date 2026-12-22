@@ -1,12 +1,8 @@
 {
   "menu": "INFANZIA",
   "source": "https://www.menuchiaro.it/cinisellobalsamo/it#/MenuDettaglio/MTA2ODA2X01JQ0lJTg==/Utenza/SU5G",
-  "updated_at": "2026-12-21T05:40:35.546Z",
+  "updated_at": "2026-12-22T05:40:33.173Z",
   "days": {
-    "2026-11-21": {
-      "closed": true,
-      "items": []
-    },
     "2026-11-22": {
       "closed": true,
       "items": []
@@ -753,6 +749,31 @@
         {
           "category": "Contorno",
           "dish": "PURE' DI PATATE"
+        },
+        {
+          "category": "Pane",
+          "dish": "PANE"
+        },
+        {
+          "category": "Frutta Dessert",
+          "dish": "FRUTTA DI STAGIONE"
+        }
+      ]
+    },
+    "2027-01-01": {
+      "closed": false,
+      "items": [
+        {
+          "category": "Primo piatto",
+          "dish": "CREMA DI LENTICCHIE CON FARRO"
+        },
+        {
+          "category": "Secondo piatto",
+          "dish": "FORMAGGIO STRACCHINO"
+        },
+        {
+          "category": "Contorno",
+          "dish": "ERBETTE* ALL'OLIO"
         },
         {
           "category": "Pane",
