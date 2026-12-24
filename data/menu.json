@@ -1,33 +1,8 @@
 {
   "menu": "INFANZIA",
   "source": "https://www.menuchiaro.it/cinisellobalsamo/it#/MenuDettaglio/MTA2ODA2X01JQ0lJTg==/Utenza/SU5G",
-  "updated_at": "2026-12-23T05:40:30.675Z",
+  "updated_at": "2026-12-24T05:40:27.302Z",
   "days": {
-    "2026-11-23": {
-      "closed": false,
-      "items": [
-        {
-          "category": "Primo piatto",
-          "dish": "PASTA AL POMODORO"
-        },
-        {
-          "category": "Secondo piatto",
-          "dish": "PETTO DI POLLO ALLA PIZZAIOLA"
-        },
-        {
-          "category": "Contorno",
-          "dish": "FAGIOLINI* ALL'OLIO"
-        },
-        {
-          "category": "Pane",
-          "dish": "PANE INTEGRALE"
-        },
-        {
-          "category": "Frutta Dessert",
-          "dish": "FRUTTA DI STAGIONE"
-        }
-      ]
-    },
     "2026-11-24": {
       "closed": false,
       "items": [
@@ -782,6 +757,10 @@
       ]
     },
     "2027-01-02": {
+      "closed": true,
+      "items": []
+    },
+    "2027-01-03": {
       "closed": true,
       "items": []
     }
