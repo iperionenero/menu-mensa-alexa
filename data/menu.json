@@ -1,33 +1,8 @@
 {
   "menu": "INFANZIA",
   "source": "https://www.menuchiaro.it/cinisellobalsamo/it#/MenuDettaglio/MTA2ODA2X01JQ0lJTg==/Utenza/SU5G",
-  "updated_at": "2026-12-27T05:40:40.201Z",
+  "updated_at": "2026-12-28T05:40:35.399Z",
   "days": {
-    "2026-11-27": {
-      "closed": false,
-      "items": [
-        {
-          "category": "Primo piatto",
-          "dish": "PASTA INTEGRALE AL PESTO"
-        },
-        {
-          "category": "Secondo piatto",
-          "dish": "HAMBURGER CECI E VERDURE*"
-        },
-        {
-          "category": "Contorno",
-          "dish": "INSALATA MISTA"
-        },
-        {
-          "category": "Pane",
-          "dish": "PANE"
-        },
-        {
-          "category": "Frutta Dessert",
-          "dish": "FRUTTA DI STAGIONE"
-        }
-      ]
-    },
     "2026-11-28": {
       "closed": true,
       "items": []
@@ -757,6 +732,31 @@
         {
           "category": "Pane",
           "dish": "PANE DI GRANO DURO"
+        },
+        {
+          "category": "Frutta Dessert",
+          "dish": "FRUTTA DI STAGIONE"
+        }
+      ]
+    },
+    "2027-01-07": {
+      "closed": false,
+      "items": [
+        {
+          "category": "Primo piatto",
+          "dish": "PASTA ALLA CREMA DI FORMAGGI"
+        },
+        {
+          "category": "Secondo piatto",
+          "dish": "TORTINO RICOTTA E ZUCCHINE"
+        },
+        {
+          "category": "Contorno",
+          "dish": "INSALATA VERDE"
+        },
+        {
+          "category": "Pane",
+          "dish": "PANE"
         },
         {
           "category": "Frutta Dessert",
