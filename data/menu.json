@@ -1,33 +1,8 @@
 {
   "menu": "INFANZIA",
   "source": "https://www.menuchiaro.it/cinisellobalsamo/it#/MenuDettaglio/MTA2ODA2X01JQ0lJTg==/Utenza/SU5G",
-  "updated_at": "2027-01-01T05:40:37.841Z",
+  "updated_at": "2027-01-02T05:40:29.862Z",
   "days": {
-    "2026-12-02": {
-      "closed": false,
-      "items": [
-        {
-          "category": "Primo piatto",
-          "dish": "PASTA POMODORO E PESTO"
-        },
-        {
-          "category": "Secondo piatto",
-          "dish": "FRITTATA AL FORMAGGIO"
-        },
-        {
-          "category": "Contorno",
-          "dish": "INSALATA VERDE"
-        },
-        {
-          "category": "Pane",
-          "dish": "PANE DI GRANO DURO"
-        },
-        {
-          "category": "Frutta Dessert",
-          "dish": "FRUTTA DI STAGIONE"
-        }
-      ]
-    },
     "2026-12-03": {
       "closed": false,
       "items": [
@@ -761,6 +736,31 @@
         {
           "category": "Pane",
           "dish": "PANE INTEGRALE"
+        },
+        {
+          "category": "Frutta Dessert",
+          "dish": "FRUTTA DI STAGIONE"
+        }
+      ]
+    },
+    "2027-01-12": {
+      "closed": false,
+      "items": [
+        {
+          "category": "Primo piatto",
+          "dish": "PASTA AGLIO E OLIO"
+        },
+        {
+          "category": "Secondo piatto",
+          "dish": "MOZZARELLA"
+        },
+        {
+          "category": "Contorno",
+          "dish": "FAGIOLINI* ALL'OLIO"
+        },
+        {
+          "category": "Pane",
+          "dish": "PANE"
         },
         {
           "category": "Frutta Dessert",
